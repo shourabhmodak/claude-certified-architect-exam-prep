@@ -201,6 +201,6 @@ result = handlers[response.stop_reason](response)
 
 ---
 
-👉 **[Get 360 practice questions — Free Enrollment](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[40% OFF Udemy Coupon - Limited time only](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**
 
 → Next: [Domain 2 — Tool Design & MCP](./domain2-tool-design-mcp.md)

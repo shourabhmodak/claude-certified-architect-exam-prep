@@ -2,7 +2,7 @@
 
 10 scenario-based questions across all exam domains. Same format, difficulty, and depth as the Udemy practice tests.
 
-👉 **[Get 360 more — Free Enrollment (100 slots)](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[Get 360 more — 40% OFF Udemy Practice Tests](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**
 
 ---
 
@@ -445,7 +445,7 @@ Combined, these two changes typically reduce costs 70–80% without quality loss
 
 These 10 cover ~3% of the exam content. The full course has 6 complete exams with the same scenario depth, domain weighting, and explanation quality.
 
-👉 **[Enroll Free — 100 Coupon Slots Available](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[40% OFF Udemy Coupon - Limited time only](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**
 
 *Coupon gives 100% off. Single use. First 100 enrollments only. All I ask: leave an honest review.*
 

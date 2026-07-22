@@ -1,7 +1,7 @@
 # Claude Certified Architect – Foundations (CCA-F) Exam Prep
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Udemy](https://img.shields.io/badge/Udemy-6%20Practice%20Tests-EC5252?logo=udemy&logoColor=white)](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?referralCode=D8A4535C0858621CB62B)
+[![Udemy](https://img.shields.io/badge/Udemy-6%20Practice%20Tests-EC5252?logo=udemy&logoColor=white)](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)
 [![Live Simulator](https://img.shields.io/badge/Live-Exam%20Simulator-667eea)](https://shourabhmodak.github.io/claude-certified-architect-exam-prep/cca-f-simulator.html)
 [![Stars](https://img.shields.io/github/stars/shourabhmodak/claude-certified-architect-exam-prep?style=social)](https://github.com/shourabhmodak/claude-certified-architect-exam-prep/stargazers)
 
@@ -25,9 +25,9 @@ Free study guide, domain cheat sheets, interactive practice exam, and scenario-b
 
 ---
 
-## 🎁 100 Free Udemy Enrollment Slots
+## 🎁 40% OFF Udemy Enrollment Slots
 
-Giving away **100 free enrollments** to the full practice test course in exchange for honest reviews.
+Giving away **40% OFF enrollments** to the full practice test course for a limited time only.
 
 **What you get:**
 - 6 full-length simulated exams (360 unique scenario-based questions)
@@ -35,9 +35,9 @@ Giving away **100 free enrollments** to the full practice test course in exchang
 - Deep-dive explanations — *why* each option is correct or an anti-pattern
 - Direct links to official Anthropic docs and Cookbook samples
 
-👉 **[Claim Free Slot — Coupon Applied at Link](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[Claim 40% OFF — Coupon Applied at Link](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**
 
-*Single-use coupon. First 100 only. Leave an honest review — that's the only ask.*
+*Single-use coupon. Limited time only. Leave an honest review, my only request.*
 
 ---
 

@@ -14,4 +14,4 @@ Quick-reference cards for all 5 exam domains. Copy-paste code patterns, exam tra
 
 ---
 
-👉 **[Free Udemy Enrollment — 100 slots](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[40% OFF Udemy Coupon - Limited time only](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**

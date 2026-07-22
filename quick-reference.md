@@ -180,4 +180,4 @@ When the exam shows you a bug, ask: "Is enforcement happening in code (good) or 
 
 ---
 
-👉 **[Free Udemy Enrollment — 100 slots](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=FFA33A1350C02189AC15)**
+👉 **[40% OFF Udemy Coupon - Limited time only](https://www.udemy.com/course/claude-certified-architect-cca-f-6-practice-tests-2026/?couponCode=EBBBCB74E954B3D67F16)**
